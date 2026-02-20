@@ -1,0 +1,4 @@
+mkdir bcw-academy
+cd bcw-academy
+npm init -y
+npm install express mongoose bcryptjs jsonwebtoken cors dotenv

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Check Result</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <div class="logo"><h1>Govt<span>Result</span></h1></div>
+        <nav><a href="index.html">Home</a></nav>
+    </header>
+
+    <div class="form-container">
+        <h2 style="text-align:center;">Check Examination Result</h2>
+        <div class="form-group">
+            <label>Exam Name</label>
+            <select id="exam_name">
+                <option value="SSC CGL 2025">SSC CGL 2025</option>
+                <option value="UPSC Pre 2025">UPSC Pre 2025</option>
+            </select>
+        </div>
+        <div class="form-group">
+            <label>Roll Number</label>
+            <input type="text" id="roll_number" placeholder="Enter Roll No">
+        </div>
+        <button onclick="checkResult()" class="btn btn-login" style="width:100%;">Search Result</button>
+
+        <div id="result-display" class="result-box">
+            <h3>Result Details</h3>
+            <p><strong>Name:</strong> <span id="res-name"></span></p>
+            <p><strong>Marks:</strong> <span id="res-marks"></span></p>
+            <p><strong>Status:</strong> <span id="res-status" style="font-weight:bold;"></span></p>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

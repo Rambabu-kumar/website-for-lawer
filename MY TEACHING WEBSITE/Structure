@@ -1,0 +1,24 @@
+/bcw-academy
+│
+├── .env                  # Environment variables (Secrets)
+├── package.json          # Backend dependencies
+├── frontend
+│   ├── index.html        # Landing Page
+│   ├── dashboard.html    # Student Area
+│   └── assets
+│       ├── css
+│       │   └── style.css # Glassmorphism & Animations
+│       ├── js
+│       │   └── main.js   # API calls & UI Logic
+│       └── images
+│           └── logo.png
+│
+├── backend
+│   ├── server.js         # Main Entry Point
+│   ├── models
+│   │   ├── User.js       # Student Schema
+│   │   └── Course.js     # Course Schema
+│   └── routes
+│       └── auth.js       # Login/Register Routes
+│
+└── uploads               # Storage for assets
